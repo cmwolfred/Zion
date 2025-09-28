@@ -1,0 +1,5 @@
+print(f"^_^")
+print(f"(oo)\______")
+print(f"(..)\      )\/\/")
+print(f"    ||----w |")
+print(f"    ||     ||")
